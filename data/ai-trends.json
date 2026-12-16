@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-15T08:16:34.307Z",
+  "generated_at": "2026-12-16T04:55:59.724Z",
   "items": [
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "En la segunda jornada del G20, Trump instará a los líderes mundiales a aumentar la producción energética e impulsar la inteligencia artificial - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOFNMWFEwdEE3Y2gweG95XzgzNDRoZWc5QlpCZVNOaHFWQkM5WVlrVVd6WXhreXZQUUJDWVMwbW5TejNYcG56ejJKWl9oVVNfTzg1U0hsdi1fR2s3S0pFMlYzSU1kcnlkM2dLQ00zM3ZRNUVHam1SSktGcURGb1AxX1NUTjB2LUVUME8xRlp6WnUyTXVhWlkxNEwtM2FfZk0temRNSl9heVpWamZTMmxFSFc0Y1FMTUdJWl9mdk9PNHQtTTk2TXZ4ZmhGWTRVUnhnZnRwYVBJVnBiUlE5QUQ2aWlWMF9qWk9UMDU5OVRPT2JsZDJ6VFh0T1paRWlWYTgxTEtvT2tfZDNrNGIxVXd6WXdSN0hPcWpVR0sw0gG2AkFVX3lxTE1hS2RucjZGM2xfRl9LaS1yMGIxeWw3Wllxc09lTnhwcm0wN3I4TUZiSmpxWlBxZzFJcmxrS1llSlc2ZlR4bmlObGU4WkZWcG1kVWVQT01aQWxqNUxHXzBrTzJjUDd2aVdQMFlpTl9fdUU0ZGVhYTN2Rmx2VERwMHRUY1VOV0IxcUtydlVWTWlJVFEyY0VkQzRKRjZPaU8tZU5GdHRFbGJDU3M1eDl4T1JxeGdQWU5icFYwdGNpVHpDNDJCSlNaUkpKaGFUbllzYjl5dVhTc1I1Zk03MmlFa1hfVUV1NFdEZFg2Q1dnRTh1aVN5QWsxTVN3cTdlNkxnbk5YWXFmam50MEpzQVJ4a2U1eE5zTU45QWdTVGswSTdOR3BjaHI4TzJ6YzdvdnpEM19Ta29wUGc?oc=5",
-      "date": "2026-12-15",
+      "title": "Anthropic's proposed AI safety bill only kicks in if 50 deaths or $1B in damages",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-proposed-ai-safety-bill-only-kicks-in-if-50-deaths-or-usd1-billion-in-damages-are-on-the-line-proposal-would-effectively-make-the-commerce-department-the-only-agency-capable-of-stopping-an-ai-model",
+      "date": "2026-10-18",
       "take": ""
     },
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "Javier Quintero, psiquiatra: “No uses la IA para evitar parte de tu esfuerzo mental” - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0l5YnV0UmZ4UXlBQnJlR210ajBYQlo4N0ExNjZoQ0ttVllCci1uSmtJdlZpOVpmN2t5dVpmZUplNWM4TEZiM3o1SEpvMVdUYlFQMFRyZUVsd1g5QVQ0QmZTRHhHVXRDS2luaVg2NG1TeHJNbnpUdUJxanp6RmlrR3NEWi1fY2RuU2l0S3U5eGtHdlZNdGs2X1NnbW8wYXNZTF9PWG9HbHJvb3Z4SmZ2b05NWVQ4bUhuV2JBLVNyZWPSAdsBQVVfeXFMUHpnNUFZMTJOcjBJVHBrUUhxUG15bUM2QzBDclhOazJBODZRRjhBNEt4OTA2OTd2TFY4Tk9mbG5CQlExd3d4OGV4TUJPa0pra3RlUHhDX0ZtZE1ycDFjeGhrb3NBZV9VRl94a1hEQ2h6SF8zcHg5aWhISFEtaHBtLU5ia0k4dDNLZk9WeVpOR1FYejg4Q2xoRm5BS2FNRHh2dGpkeUFzVUl0TVQ1Snh1QkQ5eVFzOGtmeEtKbTkwVEUyTHkwVFZTbVVWUTVfNUN1RHFXRnpvN2JlbWpz?oc=5",
-      "date": "2026-12-15",
+      "title": "Anthropic bans 'abusive or cruel behavior' towards Claude",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude",
+      "date": "2026-10-08",
       "take": ""
     },
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "La Fed desafía a Trump y amenaza con poner fin a la euforia por la inteligencia artificial - Ambito",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXBFVU9ROUZITUotREliN05zRmtVeEZrLUt1dTE4alMzTlE0Q09hR3RKdXNjZWtWSVM4X1ZVYkZGTk5WN3dYSGk0X2dPVTdsSjNFelc0d3BycGpsWTFaNVM5T3RGaG9LX255dEpNQm93cEc3WVNCMkZyVEpobWdjaUg1VTduOHJIc2N4VHlzMEMzQkNBZnJDSEhJMDR1RTJTYTBLNXRLc0dIZmNuMi1jd1BPTGRXZFdmdEdz0gHAAUFVX3lxTE9RZkpTcWcyWVIzZVdTLW5HM2hoRFNBOUdPYS12a1pBdjdLYXVETzRQcEhNR2xDaHJpLUxaZmVJSkpUbXp0UFhkSm5aRW5qSEFyYVowVWxNOUlxWDFUeTF6VDNPVjNIVjNOQVJyLTFhRzBOeUowWWFqTERuNmR5eFhHV0txRWxfYUl2ck1VLUNyTlpVU2hWa0NvU3ktSzNZRHAwenNhZi11UVgteGlpaDdKRFdRdjYybGpKOU1LaWJMZg?oc=5",
-      "date": "2026-12-14",
+      "title": "Most Americans don't trust AI – or the people in charge of it (2025)",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/644853/pew-gallup-data-americans-dont-trust-ai",
+      "date": "2026-05-18",
       "take": ""
     },
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "La cocina de las noticias y el impacto de la inteligencia artificial - La Nación",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGJFTHJuX2ZsVkE2Q21RX2xSampjNkpLbGZ6ZmlPbXl6Y2s2dE9iLWJTWkRyLVhMbnFibGhCQUdUR1NQQ1NNLW41NkRFNkgwNGZ6VVNad08zR3BTd1N5NEw0OFRoNDYxbHFCY2tna1I5YlUtajNZU1c0ZFFtVXc1RDMwWjkxRnNhcGtSeGJiSjkxU25LUEt4UFlTVkItLW5mWHNIbFNiX2U0U3ZieVR5bGNTUmlZRGdO?oc=5",
-      "date": "2026-12-14",
+      "title": "Grammarly is offering ‘expert’ AI reviews from famous dead and living writers",
+      "url": "https://www.wired.com/story/grammarly-is-offering-expert-ai-reviews-from-your-favorite-authors-dead-or-alive/",
+      "date": "2026-03-05",
       "take": ""
     },
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "Inteligencia Artificial y data center: menos agua y más extractivismo - elDiarioAR.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUtfSVRwQzRDb1ZXWl9hZHhKd3R0ZlBEMDlqWnBjbTlwOWZCQlI5NlVwenZZWWhtQ0dtd0lBWHNrTnB6X0F6TGJDZG93VlhFOXlrNmdzcFJfT3paa1BoQVNWTkZONjhOQl9IQUc2bndQMFp6ZUVBRnVqbmtIRHg3VDVad2JjLTI1YTk4SkF0cm5lTWJhY09FNVJuMkcyeUtrZGNMemMwR1RMS1drRHZGbEZCS3ZQYU90LVNUMjZn0gHDAUFVX3lxTFB5QTY3RU51MGRZUjB6LXBudXVRNUwtMGY0WC0zczB0Qjk2b0VrcU9qWWhISFVDZFk3VHJtcFcxQlpULWdDRVhWaC0zbWFreFpoNG1sODdMYWYtMndJbkZGZWk3RTR3MkNFLWFFWHVPNDZiN2tuTnVEWlhTM3ZxRnQ2Ml91dUVCQlRETmJZV2JUU1lyTUV6REc2cG5lbi1kakpnVjVKU0JWQUdfZ3JhZ19XWVFKd3ZwR0hidDEzTERuYURFMA?oc=5",
-      "date": "2026-12-13",
+      "title": "Show HN: Maths, CS and AI Compendium",
+      "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
+      "date": "2026-02-16",
       "take": ""
     },
     {
-      "source": "Google News",
+      "source": "Hacker News",
       "type": "community",
-      "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzQ2p6Wkd5RGxTME11YVNLMDZiOV9jazNZYzVTdGFiODRVRGdvdmh4Si1GU0tmUzExR1FIc3ZMUFVJUGlCRnE5ZVk3Y1hQd1k2bFEtQlpvaG9OTzZS0gFiQVVfeXFMTXFzd2N1WWZBZHZQcWhmelBxX3dJSnJLcmhkZ3BMdUExZzZsa3g4OTg4ZWFmbTBPX09SaHRXbTM1Mkl5ZnJXV3JmNnFla3RnZmFmQ0pXQUU3UXVKcGVDejZNZFE?oc=5",
-      "date": "2026-12-13",
+      "title": "Microsoft has a problem: lack of demand for its AI products",
+      "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-has-a-problem-nobody-wants-to-buy-or-use-its-shoddy-ai",
+      "date": "2025-12-08",
       "take": ""
     }
   ]
